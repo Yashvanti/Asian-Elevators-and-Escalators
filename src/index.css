@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #F25207;
+  --color-primary-dark: #C43C00;
+  --color-primary-light: #FF8A37;
+  --color-secondary: #0F172A;
+  --color-accent: #FFB800;
+  --color-warning: #EF4444;
+  --color-surface: #F8FAFC;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Poppins", "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0F172A;
+}
+::-webkit-scrollbar-thumb {
+  background: #FF8A37;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #F25207;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #FFFFFF;
+  color: #0F172A;
+  overflow-x: hidden;
+}
+
+/* Glassmorphism navbar styles */
+.glass-nav {
+  background-color: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Blueprint Grid Background - animated options */
+.blueprint-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+}
+
+.blueprint-grid-move {
+  animation: grid-slide 40s linear infinite;
+}
+
+@keyframes grid-slide {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 40px 40px;
+  }
+}
+
+.blueprint-grid-accent {
+  background-size: 8px 8px;
+  background-image: 
+    linear-gradient(to right, rgba(242, 82, 7, 0.02) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 82, 7, 0.02) 1px, transparent 1px);
+}
+
+/* Custom soft light & dark mesh gradient overlays */
+.industrial-glow-dark {
+  background: radial-gradient(circle at 50% 50%, rgba(242, 82, 7, 0.15) 0%, transparent 60%);
+}
+
+.industrial-glow-light {
+  background: radial-gradient(circle at 10% 20%, rgba(242, 82, 7, 0.06) 0%, transparent 40%),
+              radial-gradient(circle at 90% 80%, rgba(255, 184, 0, 0.03) 0%, transparent 40%);
+}
+
+/* Advanced hover border trace effect */
+.border-trace {
+  position: relative;
+  overflow: hidden;
+}
+
+.border-trace::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -50%;
+  width: 200%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 138, 55, 0.4), transparent);
+  transform: skewX(-25deg);
+  transition: 0.75s;
+}
+
+.border-trace:hover::before {
+  left: 120%;
+}
+
+/* Shimmer card lighting */
+.card-shimmer {
+  position: relative;
+}
+.card-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 0%,
+    transparent 25%,
+    rgba(255, 255, 255, 0.04) 30%,
+    rgba(255, 255, 255, 0.08) 33%,
+    rgba(255, 255, 255, 0.04) 36%,
+    transparent 42%,
+    transparent 100%
+  );
+  background-size: 200% 100%;
+  background-position: 100% 0;
+  transition: background-position 0.6s ease;
+  pointer-events: none;
+}
+.card-shimmer:hover::after {
+  background-position: 0 0;
+}
+
+/* Dot grid overlay for blueprints */
+.dot-grid {
+  background-image: miter-limit;
+  background-size: 24px 24px;
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+}
+
+.dot-grid-dark {
+  background-size: 24px 24px;
+  background-image: radial-gradient(circle, rgba(15, 23, 42, 0.05) 1px, transparent 1px);
+}

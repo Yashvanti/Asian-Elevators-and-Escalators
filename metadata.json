@@ -1,0 +1,6 @@
+{
+  "name": "Asian Elevators & Escalators",
+  "description": "Premium B2B industrial engineering website for Asian Elevators & Escalators, specializing in hydraulic stack parking, smart car parking solutions, elevators, escalators, and heavy-duty industrial lifting systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
