@@ -426,7 +426,7 @@ export default function EngineeringShowcase() {
           </div>
 
           {/* Right Column: Controller Dashboard & telemetry stats (5 cols) */}
-          <div className="lg:col-span-12 xl:col-span-5 flex flex-col justify-between space-y-6">
+          <div className="lg:col-span-5 flex flex-col justify-between space-y-6">
             
             {/* 1. Hydraulic controls panel */}
             <div className="bg-[#111827] rounded-xl border border-white/10 p-6 space-y-4">
